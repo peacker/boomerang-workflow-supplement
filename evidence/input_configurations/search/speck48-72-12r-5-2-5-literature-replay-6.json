@@ -1,0 +1,24 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.speck_block_cipher:SpeckBlockCipher",
+  "constructor_arguments": {
+    "number_of_rounds": 12,
+    "block_bit_size": 48,
+    "key_bit_size": 72
+  },
+  "rounds": 12,
+  "scope": "single-key difference model",
+  "split": [
+    5,
+    2,
+    5
+  ],
+  "search_method": "find_one_boomerang_trail",
+  "search_seed": null,
+  "solver": "gecode",
+  "time_limit_seconds": 600,
+  "claasp_revision": "50b28fd5bfc807b8c7a56c7fcd1e20b8fe538da7",
+  "server": "cuda4",
+  "threads": 4,
+  "endpoint_reference": "search/references/literature-replay-endpoints.json",
+  "endpoint_case": "speck48-72-12r-5-2-5-literature-replay-6"
+}

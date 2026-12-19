@@ -1,0 +1,14 @@
+{
+  "search_output": "search/outputs/speck32-64-10r-4-2-4-literature-replay-3.json",
+  "search_output_sha256": "2e27e87c111908e4e8c52db3d396ae105a6a99e00a38a5d752824abfe2dd64d3",
+  "mode": "uniform_keys",
+  "shards": 4,
+  "trials_per_worker": 1073741824,
+  "threads": 1,
+  "seed_start": 202612020753,
+  "seed_stride": 1,
+  "server": "cuda3",
+  "backend": "cuda",
+  "batch_size": 1048576,
+  "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de"
+}

@@ -1,0 +1,24 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.simon_block_cipher:SimonBlockCipher",
+  "constructor_arguments": {
+    "block_bit_size": 32,
+    "key_bit_size": 64,
+    "number_of_rounds": 13
+  },
+  "rounds": 13,
+  "scope": "single-key difference model",
+  "split": [
+    6,
+    1,
+    6
+  ],
+  "search_method": "find_lowest_weight_boomerang_trail",
+  "search_seed": null,
+  "solver": "cp-sat",
+  "time_limit_seconds": 7200,
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "server": "epyc2",
+  "threads": 8,
+  "endpoint_reference": "search/references/category-replay-endpoints.json",
+  "endpoint_case": "simon32-64-13r-6-1-6-replay-candidate"
+}

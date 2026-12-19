@@ -1,0 +1,14 @@
+{
+  "speck48-72-12r-5-2-5-literature-replay-6": {
+    "delta": "0x20082120200",
+    "nabla": "0x80a02085a4",
+    "literature_record": 6,
+    "role": "published endpoint"
+  },
+  "speck32-64-10r-4-2-4-literature-replay-3": {
+    "delta": "0x28000010",
+    "nabla": "0x81028108",
+    "literature_record": 3,
+    "role": "published endpoint"
+  }
+}

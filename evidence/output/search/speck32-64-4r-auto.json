@@ -1,0 +1,293 @@
+{
+  "cipher": "speck_p32_k64_o32_r4",
+  "model_type": "boomerang",
+  "solver_name": "gecode",
+  "solving_time_seconds": 0.489,
+  "memory_megabytes": -1,
+  "components_values": {
+    "upper_plaintext": {
+      "value": "0x00102000",
+      "weight": 0
+    },
+    "upper_key": {
+      "value": "0x0000000000000000",
+      "weight": 0
+    },
+    "upper_xor_1_5": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "upper_xor_2_5": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "lower_intermediate_output_1_12": {
+      "value": "0x00102000",
+      "weight": 0
+    },
+    "lower_key": {
+      "value": "0x0000000000000000",
+      "weight": 0
+    },
+    "lower_xor_2_5": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "lower_xor_3_5": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "upper_rot_0_0": {
+      "value": "0x2000",
+      "weight": 0
+    },
+    "upper_modadd_0_1": {
+      "value": "0x0000",
+      "weight": 1.0
+    },
+    "upper_xor_0_2": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "upper_rot_0_3": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "upper_xor_0_4": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "upper_intermediate_output_0_6": {
+      "value": "0x00008000",
+      "weight": 0
+    },
+    "upper_rot_1_6": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "upper_modadd_1_7": {
+      "value": "0x8000",
+      "weight": 0.0
+    },
+    "upper_xor_1_8": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "upper_rot_1_9": {
+      "value": "0x0002",
+      "weight": 0
+    },
+    "upper_xor_1_10": {
+      "value": "0x8002",
+      "weight": 0
+    },
+    "upper_intermediate_output_1_12": {
+      "value": "0x80008002",
+      "weight": 0
+    },
+    "upper_rot_2_6": {
+      "value": "0x0100",
+      "weight": 0
+    },
+    "upper_modadd_2_7": {
+      "value": "0x8102",
+      "weight": 2.0
+    },
+    "upper_xor_2_8": {
+      "value": "0x8102",
+      "weight": 0
+    },
+    "upper_rot_2_9": {
+      "value": "0x000a",
+      "weight": 0
+    },
+    "upper_xor_2_10": {
+      "value": "0x8108",
+      "weight": 0
+    },
+    "upper_intermediate_output_2_12": {
+      "value": "0x81028108",
+      "weight": 0
+    },
+    "lower_rot_2_6": {
+      "value": "0x2000",
+      "weight": 0
+    },
+    "lower_modadd_2_7": {
+      "value": "0x0000",
+      "weight": 1.0
+    },
+    "lower_xor_2_8": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "lower_rot_2_9": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "lower_xor_2_10": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "lower_intermediate_output_2_12": {
+      "value": "0x00008000",
+      "weight": 0
+    },
+    "lower_rot_3_6": {
+      "value": "0x0000",
+      "weight": 0
+    },
+    "lower_modadd_3_7": {
+      "value": "0x8000",
+      "weight": 0.0
+    },
+    "lower_xor_3_8": {
+      "value": "0x8000",
+      "weight": 0
+    },
+    "lower_rot_3_9": {
+      "value": "0x0002",
+      "weight": 0
+    },
+    "lower_xor_3_10": {
+      "value": "0x8002",
+      "weight": 0
+    },
+    "lower_cipher_output_3_12": {
+      "value": "0x80008002",
+      "weight": 0
+    }
+  },
+  "total_weight": "2.0",
+  "status": "SATISFIABLE",
+  "solver_status": "OPTIMAL_SOLUTION",
+  "upper_weight": 1.0,
+  "middle_weight": 0.0,
+  "lower_weight": 0.0,
+  "boomerang_structure": {
+    "top_part_number_of_rounds": 2,
+    "middle_part_number_of_rounds": 1,
+    "bottom_part_number_of_rounds": 1
+  },
+  "boomerang_probability_factors": {
+    "p": 0.5,
+    "q": 1.0,
+    "r": 1.0,
+    "p_squared_q_squared_r": 0.25,
+    "log2_p_squared_q_squared_r": -2.0,
+    "kind": "local_characteristic_estimate"
+  },
+  "weight_type": "local_characteristic_weight_estimate",
+  "building_time_seconds": 0.00036720899515785277,
+  "round_split_search": {
+    "results": [
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 0,
+          "middle_part_number_of_rounds": 1,
+          "bottom_part_number_of_rounds": 3
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "14.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 0,
+          "middle_part_number_of_rounds": 2,
+          "bottom_part_number_of_rounds": 2
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "7.02"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 0,
+          "middle_part_number_of_rounds": 3,
+          "bottom_part_number_of_rounds": 1
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "10.5"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 0,
+          "middle_part_number_of_rounds": 4,
+          "bottom_part_number_of_rounds": 0
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "34.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 1,
+          "middle_part_number_of_rounds": 1,
+          "bottom_part_number_of_rounds": 2
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "OPTIMAL_SOLUTION",
+        "total_weight": "2.07"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 1,
+          "middle_part_number_of_rounds": 2,
+          "bottom_part_number_of_rounds": 1
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "7.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 1,
+          "middle_part_number_of_rounds": 3,
+          "bottom_part_number_of_rounds": 0
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "10.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 2,
+          "middle_part_number_of_rounds": 1,
+          "bottom_part_number_of_rounds": 1
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "OPTIMAL_SOLUTION",
+        "total_weight": "2.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 2,
+          "middle_part_number_of_rounds": 2,
+          "bottom_part_number_of_rounds": 0
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "15.0"
+      },
+      {
+        "boomerang_structure": {
+          "top_part_number_of_rounds": 3,
+          "middle_part_number_of_rounds": 1,
+          "bottom_part_number_of_rounds": 0
+        },
+        "status": "SATISFIABLE",
+        "solver_status": "SATISFIED",
+        "total_weight": "16.0"
+      }
+    ],
+    "all_splits_proven": false,
+    "best_split": {
+      "top_part_number_of_rounds": 2,
+      "middle_part_number_of_rounds": 1,
+      "bottom_part_number_of_rounds": 1
+    },
+    "elapsed_seconds": 250.78352133298176
+  }
+}

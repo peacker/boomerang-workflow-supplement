@@ -1,0 +1,22 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.cham_block_cipher:ChamBlockCipher",
+  "constructor_arguments": {
+    "number_of_rounds": 18,
+    "block_bit_size": 64,
+    "key_bit_size": 128
+  },
+  "rounds": 18,
+  "scope": "single-key difference model",
+  "split": [
+    8,
+    2,
+    8
+  ],
+  "search_method": "find_lowest_weight_boomerang_trail",
+  "search_seed": null,
+  "solver": "gecode",
+  "time_limit_seconds": 1800,
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "server": "tacocat",
+  "threads": 8
+}

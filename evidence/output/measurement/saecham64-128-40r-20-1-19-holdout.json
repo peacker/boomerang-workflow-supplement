@@ -1,0 +1,2300 @@
+{
+  "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+  "split": [
+    20,
+    1,
+    19
+  ],
+  "search_reference_sha256": "3c7914ceeadc61c0f14117c6c2599b1540e4851802732b20366407bc86e8fa4f",
+  "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+  "server": "epyc1",
+  "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+  "threads": 64,
+  "elapsed_seconds": 18486.93172834348,
+  "trials": 1099511627776,
+  "nondegenerate_hits": 29,
+  "probability": 2.637534635141492e-11,
+  "per_worker": [
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114001,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1735.1544145084918,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114003,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1741.9902206761762,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114005,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 7575914474,
+        "plaintexts": [
+          "0xf934744badb6cff8",
+          "0xf834754bad36cff8",
+          "0xe35292d2c25436d5",
+          "0xe25293d2c2d436d5"
+        ],
+        "ciphertexts": [
+          "0xefee120a1c9d5bdb",
+          "0x4d0a9ef217427844",
+          "0xefce921a9c9d7bdb",
+          "0x4d2a1ee297425844"
+        ],
+        "parameters": {
+          "key": "0x8e8b885532326123f3672c57be94827d"
+        }
+      },
+      "sampling_seconds": 1733.0160861285403,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114007,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1739.1232410212979,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114009,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1745.3142048716545,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114011,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 7914633754,
+        "plaintexts": [
+          "0x65f8f43b6e576fac",
+          "0x64f8f53b6ed76fac",
+          "0x85a1f27445a752f6",
+          "0x84a1f374452752f6"
+        ],
+        "ciphertexts": [
+          "0xf5aa611f971a1627",
+          "0x346f7f37e514551a",
+          "0xf58ae10f171a3627",
+          "0x344fff276514751a"
+        ],
+        "parameters": {
+          "key": "0xa20f2df99370fe9ccaaca78df1a587e1"
+        }
+      },
+      "sampling_seconds": 1744.593390095979,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114013,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1734.5574804991484,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114015,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 10847573972,
+        "plaintexts": [
+          "0x3ea35060c7fd8226",
+          "0x3fa35160c77d8226",
+          "0x8b7f7b226eba655f",
+          "0x8a7f7a226e3a655f"
+        ],
+        "ciphertexts": [
+          "0xb64dd14367eb584f",
+          "0xff38b8f02e47b0e1",
+          "0xb66d5153e7eb784f",
+          "0xff1838e0ae4790e1"
+        ],
+        "parameters": {
+          "key": "0x9fa6b0b1e27e6edca9952d88357de37"
+        }
+      },
+      "sampling_seconds": 1741.3347124475986,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114017,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1737.959359338507,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114019,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1741.4201309764758,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114021,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 1070553889,
+        "plaintexts": [
+          "0xa23b12ba73e38bb7",
+          "0xa33b13ba73638bb7",
+          "0x583dfcc74cb4f0f3",
+          "0x593dfdc74c34f0f3"
+        ],
+        "ciphertexts": [
+          "0x809927449e705188",
+          "0x3b7bfed51b2aaaf1",
+          "0x80b9a7541e707188",
+          "0x3b5b7ec59b2a8af1"
+        ],
+        "parameters": {
+          "key": "0x529f07a7efa34b8802637ea29021f94d"
+        }
+      },
+      "sampling_seconds": 1757.9742713142186,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114023,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 2,
+      "nondegenerate_hits": 2,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 3861584866,
+        "plaintexts": [
+          "0x2a586ab7f10ac974",
+          "0x2b586bb7f18ac974",
+          "0x695c9b82484f89fd",
+          "0x685c9a8248cf89fd"
+        ],
+        "ciphertexts": [
+          "0x148f5f8caa62fa82",
+          "0xe387c08592a3334a",
+          "0x14afdf9c2a62da82",
+          "0xe3a7409512a3134a"
+        ],
+        "parameters": {
+          "key": "0x1ee99df323227d946a329eb24d333ef3"
+        }
+      },
+      "sampling_seconds": 1738.94497172907,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114025,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 13465076709,
+        "plaintexts": [
+          "0xbe6048557fe61e1c",
+          "0xbf6049557f661e1c",
+          "0xc80bd4206a3b893f",
+          "0xc90bd5206abb893f"
+        ],
+        "ciphertexts": [
+          "0xc68f723a3496bfc5",
+          "0xcd7825adc42bd454",
+          "0xc6aff22ab4969fc5",
+          "0xcd58a5bd442bf454"
+        ],
+        "parameters": {
+          "key": "0xbafc406a9494d4269db6988dc9b2c6b8"
+        }
+      },
+      "sampling_seconds": 1744.820447676815,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114027,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1740.209089715965,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114029,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 7504502700,
+        "plaintexts": [
+          "0x843364fa9c597657",
+          "0x853365fa9cd97657",
+          "0xf3bcf35c2a967a32",
+          "0xf2bcf25c2a167a32"
+        ],
+        "ciphertexts": [
+          "0x473afc08264ddf38",
+          "0xf2c01f3c6f536488",
+          "0x471a7c18a64dff38",
+          "0xf2e09f2cef534488"
+        ],
+        "parameters": {
+          "key": "0x3bf429ed8be3556c8c32592ce8cf04e4"
+        }
+      },
+      "sampling_seconds": 1741.3405284862965,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114031,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1738.6417277092114,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114033,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 6914284511,
+        "plaintexts": [
+          "0x959b0315b362ea1a",
+          "0x949b0215b3e2ea1a",
+          "0x2f7851ed8d182fec",
+          "0x2e7850ed8d982fec"
+        ],
+        "ciphertexts": [
+          "0x5a95524bb513bcc5",
+          "0x75ebf6bab5538d33",
+          "0x5ab5d25b35139cc5",
+          "0x75cb76aa3553ad33"
+        ],
+        "parameters": {
+          "key": "0x48bdd1d363f81eaa1851808667472299"
+        }
+      },
+      "sampling_seconds": 1756.0635776091367,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114035,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 4190919020,
+        "plaintexts": [
+          "0xabd843df8739468a",
+          "0xaad842df87b9468a",
+          "0x92cbac8c1602c240",
+          "0x93cbad8c1682c240"
+        ],
+        "ciphertexts": [
+          "0x759b92462aa78c82",
+          "0xf1aba7d2b479a66e",
+          "0x75bb1256aaa7ac82",
+          "0xf18b27c23479866e"
+        ],
+        "parameters": {
+          "key": "0x1e6d9332318206f293544f8e18803793"
+        }
+      },
+      "sampling_seconds": 1736.7854421148077,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114037,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1752.5543945776299,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114039,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 634897700,
+        "plaintexts": [
+          "0xd3a642ca0891fd92",
+          "0xd2a643ca0811fd92",
+          "0x8947f29df39d81b2",
+          "0x8847f39df31d81b2"
+        ],
+        "ciphertexts": [
+          "0xf79194d4c3d97b82",
+          "0xa571cde2300b9833",
+          "0xf7b114c443d95b82",
+          "0xa5514df2b00bb833"
+        ],
+        "parameters": {
+          "key": "0x9007aa9453fa20fe6f9666929461d90d"
+        }
+      },
+      "sampling_seconds": 1752.106776645407,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114041,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 5094021137,
+        "plaintexts": [
+          "0x181e6887c915e2df",
+          "0x191e6987c995e2df",
+          "0x12a5c696c90f0e81",
+          "0x13a5c796c98f0e81"
+        ],
+        "ciphertexts": [
+          "0x2843382d6c66f436",
+          "0xf4568ce0b1fdbfa1",
+          "0x2863b83dec66d436",
+          "0xf4760cf031fd9fa1"
+        ],
+        "parameters": {
+          "key": "0xd4b6eb1917bcdf93ae89bd0bab99c764"
+        }
+      },
+      "sampling_seconds": 1738.2563117938116,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114043,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 4986682066,
+        "plaintexts": [
+          "0xa3ad3e2022e75096",
+          "0xa2ad3f2022675096",
+          "0xcaccc536eaba301b",
+          "0xcbccc436ea3a301b"
+        ],
+        "ciphertexts": [
+          "0x48e4258299a05bd0",
+          "0x364a697902def17d",
+          "0x48c4a59219a07bd0",
+          "0x366ae96982ded17d"
+        ],
+        "parameters": {
+          "key": "0xcd5a9d80a64004fd34a2420b5eb70224"
+        }
+      },
+      "sampling_seconds": 1742.6179840248078,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114045,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1737.1331894071773,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114047,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1748.5045799752697,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114049,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 1766133300,
+        "plaintexts": [
+          "0xc3f3b6c3aab9ea03",
+          "0xc2f3b7c3aa39ea03",
+          "0x31b9945ac9216d8a",
+          "0x30b9955ac9a16d8a"
+        ],
+        "ciphertexts": [
+          "0x1c2748224c30b107",
+          "0x4a57bf78ad9cd483",
+          "0x1c07c832cc309107",
+          "0x4a773f682d9cf483"
+        ],
+        "parameters": {
+          "key": "0x6dbfd40403716a8e86c8e085b86788da"
+        }
+      },
+      "sampling_seconds": 1729.3968932554126,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114051,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 15659385789,
+        "plaintexts": [
+          "0xf601291e69d63479",
+          "0xf701281e69563479",
+          "0xa0a3cdc90de9b1ae",
+          "0xa1a3ccc90d69b1ae"
+        ],
+        "ciphertexts": [
+          "0x162af39c1ea56ac8",
+          "0xc6fb92b43d862c07",
+          "0x160a738c9ea54ac8",
+          "0xc6db12a4bd860c07"
+        ],
+        "parameters": {
+          "key": "0xf9c8fcee2b87b5ab596800efec2674d4"
+        }
+      },
+      "sampling_seconds": 1739.2535188002512,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114053,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 4614312194,
+        "plaintexts": [
+          "0xfa053cca81bbf52b",
+          "0xfb053dca813bf52b",
+          "0xdd335316a377fee4",
+          "0xdc335216a3f7fee4"
+        ],
+        "ciphertexts": [
+          "0xf24c99b2e54e7285",
+          "0xe79c71198cdde146",
+          "0xf26c19a2654e5285",
+          "0xe7bcf1090cddc146"
+        ],
+        "parameters": {
+          "key": "0xa2681ffbc61a5a3e05435f6d524066d1"
+        }
+      },
+      "sampling_seconds": 1737.3600170500576,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114055,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1734.4994524670765,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114057,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1747.9296943722293,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114059,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1735.3400895791128,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114061,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 2,
+      "nondegenerate_hits": 2,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 6366772007,
+        "plaintexts": [
+          "0xd76f913b3409a146",
+          "0xd66f903b3489a146",
+          "0xa7b61be772a48df1",
+          "0xa6b61ae772248df1"
+        ],
+        "ciphertexts": [
+          "0xc10419564c687c30",
+          "0x7f99b5f84c857555",
+          "0xc1249946cc685c30",
+          "0x7fb935e8cc855555"
+        ],
+        "parameters": {
+          "key": "0x7730f3799e5939a2153f5c7b5336c836"
+        }
+      },
+      "sampling_seconds": 1762.228560006246,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114063,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1736.1323566380888,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114065,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1740.9852124387398,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114067,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1736.5645886948332,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114069,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1732.1396048106253,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114071,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1745.1045696688816,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114073,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1745.6544518740848,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114075,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 4472506684,
+        "plaintexts": [
+          "0x2935ac5fe3706ef6",
+          "0x2835ad5fe3f06ef6",
+          "0x1dad9e39181b795d",
+          "0x1cad9f39189b795d"
+        ],
+        "ciphertexts": [
+          "0xdf5ba42f0a9f92c9",
+          "0xac78e0539b92b73a",
+          "0xdf7b243f8a9fb2c9",
+          "0xac5860431b92973a"
+        ],
+        "parameters": {
+          "key": "0xa201d4eda1b509e58359002ed591ee37"
+        }
+      },
+      "sampling_seconds": 1749.1958283148706,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114077,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1739.864358369261,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114079,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 10961081205,
+        "plaintexts": [
+          "0x47c51d307accd66f",
+          "0x46c51c307a4cd66f",
+          "0xd3c311d76ba34854",
+          "0xd2c310d76b234854"
+        ],
+        "ciphertexts": [
+          "0x5a9c78a6c6c08152",
+          "0xf58be869cc2603fb",
+          "0x5abcf8b646c0a152",
+          "0xf5ab68794c2623fb"
+        ],
+        "parameters": {
+          "key": "0x5003ee396252752b05dfbe1667f634d3"
+        }
+      },
+      "sampling_seconds": 1747.0850393632427,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114081,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1733.6004476677626,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114083,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1738.3437397172675,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114085,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1729.573675410822,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114087,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 7448107358,
+        "plaintexts": [
+          "0x217ff22cf6e9a8b6",
+          "0x207ff32cf669a8b6",
+          "0x5e4605ed5dc82035",
+          "0x5f4604ed5d482035"
+        ],
+        "ciphertexts": [
+          "0x1815c9139291c9fd",
+          "0x7e3d020237f4ef33",
+          "0x183549031291e9fd",
+          "0x7e1d8212b7f4cf33"
+        ],
+        "parameters": {
+          "key": "0xb07bad34154985b5dc0ffa7fc88cdc4"
+        }
+      },
+      "sampling_seconds": 1737.2961620735005,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114089,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1807.0127578778192,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114091,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1785.425605725497,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114093,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1738.7424390977249,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114095,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1731.9322577873245,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114097,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 14012292958,
+        "plaintexts": [
+          "0xaccd0f4e9f769ffe",
+          "0xadcd0e4e9ff69ffe",
+          "0xa8d6112e65e7f66d",
+          "0xa9d6102e6567f66d"
+        ],
+        "ciphertexts": [
+          "0x83a0301d45d4aacc",
+          "0x8f7fd63d600ef69a",
+          "0x8380b00dc5d48acc",
+          "0x8f5f562de00ed69a"
+        ],
+        "parameters": {
+          "key": "0x9e4d834dfb15f8785251b32ed8645ef5"
+        }
+      },
+      "sampling_seconds": 1737.145394064486,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114099,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1744.045369906351,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114101,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 2,
+      "nondegenerate_hits": 2,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 9247922265,
+        "plaintexts": [
+          "0x4e20d4e83bb2a371",
+          "0x4f20d5e83b32a371",
+          "0xc898fcf8a03240e5",
+          "0xc998fdf8a0b240e5"
+        ],
+        "ciphertexts": [
+          "0x856e9680c6e24494",
+          "0x4450ac37a660ac4f",
+          "0x854e169046e26494",
+          "0x44702c2726608c4f"
+        ],
+        "parameters": {
+          "key": "0x424fe9e2ef319a8c60e7717642e62ad9"
+        }
+      },
+      "sampling_seconds": 1734.7071168068796,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114103,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 5987540292,
+        "plaintexts": [
+          "0xc187726d4a27f3cb",
+          "0xc087736d4aa7f3cb",
+          "0x64b017a5bf74961a",
+          "0x65b016a5bff4961a"
+        ],
+        "ciphertexts": [
+          "0xee530ddcf139eccb",
+          "0xf550b1d52d5822d6",
+          "0xee738dcc7139cccb",
+          "0xf57031c5ad5802d6"
+        ],
+        "parameters": {
+          "key": "0x37c1cc2cbb8d98ea799dc0804e542d8d"
+        }
+      },
+      "sampling_seconds": 1750.7148868190125,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114105,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 11691865121,
+        "plaintexts": [
+          "0x57f279ee8b894816",
+          "0x56f278ee8b094816",
+          "0x3c95facaac851f7a",
+          "0x3d95fbcaac051f7a"
+        ],
+        "ciphertexts": [
+          "0x50292b7de3af8b77",
+          "0x5251fce312f9e988",
+          "0x5009ab6d63afab77",
+          "0x52717cf392f9c988"
+        ],
+        "parameters": {
+          "key": "0xdc94fccc95120d2baef2ce22cf9789e3"
+        }
+      },
+      "sampling_seconds": 1733.7150699086487,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114107,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 2,
+      "nondegenerate_hits": 2,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 5485337691,
+        "plaintexts": [
+          "0xb6c1902e1ca5faef",
+          "0xb7c1912e1c25faef",
+          "0xef19695c089fd60b",
+          "0xee19685c081fd60b"
+        ],
+        "ciphertexts": [
+          "0x6d50f642a60e530a",
+          "0x7af6a7e88d92c31",
+          "0x6d707652260e730a",
+          "0x78fea6e08d90c31"
+        ],
+        "parameters": {
+          "key": "0x905e7795e3a6a0110e63d3847d20543a"
+        }
+      },
+      "sampling_seconds": 1740.5835885936394,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114109,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1764.0756972869858,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114111,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 1,
+      "nondegenerate_hits": 1,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": {
+        "index": 3489091072,
+        "plaintexts": [
+          "0x2d656023a8ba1c31",
+          "0x2c656123a83a1c31",
+          "0xf2d43b6bdb4f4d6d",
+          "0xf3d43a6bdbcf4d6d"
+        ],
+        "ciphertexts": [
+          "0xb68c9a703d4bfeea",
+          "0x903e56678f89df36",
+          "0xb6ac1a60bd4bdeea",
+          "0x901ed6770f89ff36"
+        ],
+        "parameters": {
+          "key": "0xc1fef16d2196447af3652aa069a7628b"
+        }
+      },
+      "sampling_seconds": 1781.0409022653475,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114113,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1734.243672054261,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114115,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1815.5831190655008,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114117,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1752.0285336859524,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114119,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1734.9631712501869,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114121,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1735.4642215734348,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114123,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1806.1713182032108,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114125,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1732.0012074261904,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    },
+    {
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "trials": 17179869184,
+      "seed": 2026114127,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "initial_scalar_controls": 64,
+      "witness": null,
+      "sampling_seconds": 1737.5538635952398,
+      "compiler": {
+        "source_sha256": "db6ed0d3b263e0f35b484c3e471015496236348d0307f38f8e4e263c873109b1",
+        "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-fPIC",
+          "-shared"
+        ],
+        "machine": "x86_64",
+        "binary_sha256": "b9479297fcf6798e73b748d43226575bd2e1c9e06fc427c961a7bf3fbb81ae51"
+      },
+      "plan_sha256": "683336734e53e05e76207914988f7af071e094160399a74bff92ae9a5c81396b",
+      "server": "epyc1",
+      "hostname": "jupyter-claasp-7f1c9dd-814f93-7dc7ccb7c8-rfrs9",
+      "threads": 1
+    }
+  ]
+}

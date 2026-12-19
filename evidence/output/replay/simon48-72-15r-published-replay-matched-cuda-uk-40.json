@@ -1,0 +1,228 @@
+{
+  "cipher": "simon_p48_k72_o48_r15",
+  "split": [
+    7,
+    1,
+    7
+  ],
+  "paired_with": "measurement/inputs/simon48-72-15r-7-1-7-replay-candidate-cuda-uk-40.json",
+  "endpoints": {
+    "delta": "0x000040004111",
+    "nabla": "0x000640000100"
+  },
+  "published_source": "https://eprint.iacr.org/2024/2039 Table 2 and Section 7.2",
+  "plan_sha256": "1a0c11f0a07d878335087b41fe0d4cb68b97cb9f0ad265ca05d218364be228a9",
+  "server": "cuda3",
+  "hostname": "jupyter-claasp-passwordrecovery-a8c796-57fbf99cfc-ptl62",
+  "threads": 1,
+  "elapsed_seconds": 227.05354708002415,
+  "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+  "reused_shards": 0,
+  "trials": 1099511627776,
+  "nondegenerate_hits": 9,
+  "probability": 8.185452315956354e-12,
+  "full_hits": 9,
+  "full_probability": 8.185452315956354e-12,
+  "per_worker": [
+    {
+      "cipher": "simon_p48_k72_o48_r15",
+      "trials": 274877906944,
+      "seed": 202612020754,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 2,
+      "nondegenerate_hits": 2,
+      "returning_hits": 0,
+      "witness": {
+        "index": 73739458444,
+        "plaintexts": [
+          "0x5730a3158407",
+          "0x5730e315c516",
+          "0x62f190e7959d",
+          "0x62f1d0e7d48c"
+        ],
+        "ciphertexts": [
+          "0xba9e78522813",
+          "0xdb95bf146816",
+          "0xba9838522913",
+          "0xdb93ff146916"
+        ],
+        "parameters": {
+          "key": "0xd6d685a352c67490fa"
+        }
+      },
+      "sampling_seconds": 54.05952948197955,
+      "compiler": {
+        "backend": "cuda",
+        "quartet_compile_seconds": 4.254101077094674e-05,
+        "gpu_model": "Quadro RTX 8000",
+        "cuda_version": "12.1",
+        "batch_size": 1048576,
+        "sampling_rng": "SplitMix64 per trial index",
+        "cuda_source_sha256": "1db1dcfb91c41e59dc00385a18a84eb09d9306544246e78e184314a47bc3da02"
+      },
+      "plan_sha256": "1a0c11f0a07d878335087b41fe0d4cb68b97cb9f0ad265ca05d218364be228a9",
+      "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+      "server": "cuda3",
+      "hostname": "jupyter-claasp-passwordrecovery-a8c796-57fbf99cfc-ptl62",
+      "threads": 1
+    },
+    {
+      "cipher": "simon_p48_k72_o48_r15",
+      "trials": 274877906944,
+      "seed": 202612020755,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 0,
+      "nondegenerate_hits": 0,
+      "returning_hits": 0,
+      "witness": null,
+      "sampling_seconds": 55.34740948298713,
+      "compiler": {
+        "backend": "cuda",
+        "quartet_compile_seconds": 4.254101077094674e-05,
+        "gpu_model": "Quadro RTX 8000",
+        "cuda_version": "12.1",
+        "batch_size": 1048576,
+        "sampling_rng": "SplitMix64 per trial index",
+        "cuda_source_sha256": "1db1dcfb91c41e59dc00385a18a84eb09d9306544246e78e184314a47bc3da02"
+      },
+      "plan_sha256": "1a0c11f0a07d878335087b41fe0d4cb68b97cb9f0ad265ca05d218364be228a9",
+      "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+      "server": "cuda3",
+      "hostname": "jupyter-claasp-passwordrecovery-a8c796-57fbf99cfc-ptl62",
+      "threads": 1
+    },
+    {
+      "cipher": "simon_p48_k72_o48_r15",
+      "trials": 274877906944,
+      "seed": 202612020756,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 4,
+      "nondegenerate_hits": 4,
+      "returning_hits": 0,
+      "witness": {
+        "index": 10471298850,
+        "plaintexts": [
+          "0x26fda53d63b5",
+          "0x26fde53d22a4",
+          "0x40f163f1c1d9",
+          "0x40f123f180c8"
+        ],
+        "ciphertexts": [
+          "0x52bc5fc91157",
+          "0x498af51d2db6",
+          "0x52ba1fc91057",
+          "0x498cb51d2cb6"
+        ],
+        "parameters": {
+          "key": "0xfcf63855701f769608"
+        }
+      },
+      "sampling_seconds": 55.72875854495214,
+      "compiler": {
+        "backend": "cuda",
+        "quartet_compile_seconds": 4.254101077094674e-05,
+        "gpu_model": "Quadro RTX 8000",
+        "cuda_version": "12.1",
+        "batch_size": 1048576,
+        "sampling_rng": "SplitMix64 per trial index",
+        "cuda_source_sha256": "1db1dcfb91c41e59dc00385a18a84eb09d9306544246e78e184314a47bc3da02"
+      },
+      "plan_sha256": "1a0c11f0a07d878335087b41fe0d4cb68b97cb9f0ad265ca05d218364be228a9",
+      "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+      "server": "cuda3",
+      "hostname": "jupyter-claasp-passwordrecovery-a8c796-57fbf99cfc-ptl62",
+      "threads": 1
+    },
+    {
+      "cipher": "simon_p48_k72_o48_r15",
+      "trials": 274877906944,
+      "seed": 202612020757,
+      "exhaustive": false,
+      "fixed_parameters": {},
+      "full_hits": 3,
+      "nondegenerate_hits": 3,
+      "returning_hits": 0,
+      "witness": {
+        "index": 84007754786,
+        "plaintexts": [
+          "0x58afcda0a51e",
+          "0x58af8da0e40f",
+          "0x5def7fbdb4fa",
+          "0x5def3fbdf5eb"
+        ],
+        "ciphertexts": [
+          "0xac80bbc5257f",
+          "0x99bd96dc5e52",
+          "0xac86fbc5247f",
+          "0x99bbd6dc5f52"
+        ],
+        "parameters": {
+          "key": "0xc110014c86e6f1d05b"
+        }
+      },
+      "sampling_seconds": 55.79232376697473,
+      "compiler": {
+        "backend": "cuda",
+        "quartet_compile_seconds": 4.254101077094674e-05,
+        "gpu_model": "Quadro RTX 8000",
+        "cuda_version": "12.1",
+        "batch_size": 1048576,
+        "sampling_rng": "SplitMix64 per trial index",
+        "cuda_source_sha256": "1db1dcfb91c41e59dc00385a18a84eb09d9306544246e78e184314a47bc3da02"
+      },
+      "plan_sha256": "1a0c11f0a07d878335087b41fe0d4cb68b97cb9f0ad265ca05d218364be228a9",
+      "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+      "server": "cuda3",
+      "hostname": "jupyter-claasp-passwordrecovery-a8c796-57fbf99cfc-ptl62",
+      "threads": 1
+    }
+  ],
+  "backend": "cuda",
+  "input_configuration": {
+    "cipher": "claasp.ciphers.block_ciphers.simon_block_cipher:SimonBlockCipher",
+    "constructor_arguments": {
+      "block_bit_size": 48,
+      "key_bit_size": 72,
+      "number_of_rounds": 15
+    },
+    "rounds": 15,
+    "split": [
+      7,
+      1,
+      7
+    ],
+    "scope": "published SIMON48 15-round endpoint replay; uniform master key per trial",
+    "endpoints": {
+      "delta": "0x000040004111",
+      "nabla": "0x000640000100"
+    },
+    "published_source": "https://eprint.iacr.org/2024/2039 Table 2 and Section 7.2",
+    "paired_with": "measurement/inputs/simon48-72-15r-7-1-7-replay-candidate-cuda-uk-40.json",
+    "paired_with_sha256": "e2fa87b111b56cdc501c21dfcac527f3c05dde4274c0c46ca18874f1b23280b7",
+    "mode": "uniform_keys",
+    "shards": 4,
+    "trials_per_worker": 274877906944,
+    "threads": 1,
+    "seed_start": 202612020754,
+    "seed_stride": 1,
+    "server": "cuda3",
+    "backend": "cuda",
+    "batch_size": 1048576,
+    "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+    "key_stream": "SplitMix64 per trial index; same seeds and indices as the paired candidate input"
+  },
+  "gpu_model": "Quadro RTX 8000",
+  "cuda_version": "12.1",
+  "compiler": {
+    "backend": "cuda",
+    "quartet_compile_seconds": 4.254101077094674e-05,
+    "gpu_model": "Quadro RTX 8000",
+    "cuda_version": "12.1",
+    "batch_size": 1048576,
+    "sampling_rng": "SplitMix64 per trial index",
+    "cuda_source_sha256": "1db1dcfb91c41e59dc00385a18a84eb09d9306544246e78e184314a47bc3da02"
+  }
+}

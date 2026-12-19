@@ -1,0 +1,28 @@
+{
+  "original_plan": "internal/research/holdout_simon32/plan.json",
+  "original_plan_sha256": "c8923d4f7bc191ddd0cbe2c7903d3964849594f61b9eeb47b720755e205ba0a6",
+  "search_outputs": [
+    "search/outputs/simon32-64-13r-6-1-6-replay-candidate.json",
+    "search/outputs/simon32-64-13r-6-1-6-replay-reference.json"
+  ],
+  "counting_outputs": [
+    "counting/outputs/simon32-64-13r-6-1-6-replay-candidate.json",
+    "counting/outputs/simon32-64-13r-6-1-6-replay-reference.json"
+  ],
+  "key_seed": 20261130,
+  "keys": 256,
+  "trial_pairs_per_key": 2147483648,
+  "workers": 32,
+  "threads_per_worker": 2,
+  "server": "epyc2",
+  "compiler_flags": [
+    "-O3",
+    "-march=native",
+    "-pthread"
+  ],
+  "scripts": [
+    "internal/reviewed_artifact/candidate_validation/quartet_sweep.c",
+    "internal/reviewed_artifact/candidate_validation/compare_candidates.py",
+    "internal/research/holdout_simon32/analyse_holdout.py"
+  ]
+}

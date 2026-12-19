@@ -1,0 +1,155 @@
+{
+  "scope": "Bounded end-to-end boomerang search; no manual model or solution files.\n\nEnumerate splits, solve with the CLAASP Python API, independently replay every\nSAT witness, select the smallest outer score and screen its external event on\nfresh pseudorandom inputs/keys. Scores are not external probabilities. Screening\nis exploratory, not a literature record or confirmatory cryptanalysis.\n",
+  "source_sha256": "becbcf6ff1f25afa63d65ac8c49c2776fcc106da992122e66c90cea81b08ca12",
+  "library_source_tree_sha256": "24ac6b710584437dccfd0c2b805fad63812ea125b380e1840028b2c77313c629",
+  "workflow_sha256": "9c2f1095518b1b3a3853c6e1cf8e148d1619e1f468b7d4ed7f030f8f4490c8d2",
+  "parameters": {
+    "families": [
+      "saecham"
+    ],
+    "rounds": 40,
+    "timeout": 7200,
+    "selection": "screen",
+    "pilot_samples": 4096,
+    "min_arm": 18,
+    "min_middle": 1,
+    "max_middle": 1,
+    "split": [
+      [
+        20,
+        1,
+        19
+      ]
+    ],
+    "processes": 12,
+    "samples": 1048576,
+    "seed": 2026114020,
+    "output": "/home/ema/boomerang_nov28_hpc/runs/saecham40_20_1_19.json"
+  },
+  "complete": true,
+  "results": [
+    {
+      "family": "saecham",
+      "study": "arx_andrx",
+      "requested_rounds": 40,
+      "attempts": [
+        {
+          "split": [
+            20,
+            1,
+            19
+          ],
+          "status": "SATISFIABLE",
+          "solver_status": "OPTIMAL_SOLUTION",
+          "outer_score": "66.0",
+          "witness": {
+            "inputs": [
+              [
+                "0xc2f44696fde48c98f320dc4d72a8ba6c",
+                "0x35bb657bcc1d9934"
+              ],
+              [
+                "0xc2f44696fde48c98f320dc4d72a8ba6c",
+                "0x34bb647bcc9d9934"
+              ],
+              [
+                "0xc2f44696fde48c98f320dc4d72a8ba6c",
+                "0xf12ee78fa5d2c7f4"
+              ],
+              [
+                "0xc2f44696fde48c98f320dc4d72a8ba6c",
+                "0xf02ee68fa552c7f4"
+              ]
+            ],
+            "outputs": [
+              "0xe514df98aa2bf107",
+              "0x72f804f188a9015",
+              "0xe5345f882a2bd107",
+              "0x70f005f988ab015"
+            ],
+            "delta": "0x100010000800000",
+            "nabla": "0x20801080002000",
+            "scalar_replay": true
+          },
+          "selection_screen": {
+            "status": "SCREENED",
+            "samples": 4096,
+            "seed": 16789372604493923106,
+            "nondegenerate_hits": 0,
+            "returning_hits": 0,
+            "probability": 0.0,
+            "marginal_99_percent_interval": [
+              0.0,
+              0.0012926982581626526
+            ],
+            "random_permutation_single_trial_probability": "18446744073709551614/340282366920938463389587631136930004995",
+            "random_permutation_log2_probability": -64.0,
+            "assessment": "INCONCLUSIVE",
+            "scope": "Fresh uniformly sampled parameters and plaintexts; marginal interval, no multiple-testing or literature superiority claim"
+          }
+        }
+      ],
+      "cipher": "saecham_block_cipher_k128_p64_o64_r40",
+      "claasp_rounds": 40,
+      "input_order": [
+        "key",
+        "plaintext"
+      ],
+      "selection": "pilot_external_probability_then_outer_score",
+      "screen_is_independent_of_selection": true,
+      "status": "REPLAYED",
+      "selected_split": [
+        20,
+        1,
+        19
+      ],
+      "outer_score": "66.0",
+      "witness": {
+        "inputs": [
+          [
+            "0xc2f44696fde48c98f320dc4d72a8ba6c",
+            "0x35bb657bcc1d9934"
+          ],
+          [
+            "0xc2f44696fde48c98f320dc4d72a8ba6c",
+            "0x34bb647bcc9d9934"
+          ],
+          [
+            "0xc2f44696fde48c98f320dc4d72a8ba6c",
+            "0xf12ee78fa5d2c7f4"
+          ],
+          [
+            "0xc2f44696fde48c98f320dc4d72a8ba6c",
+            "0xf02ee68fa552c7f4"
+          ]
+        ],
+        "outputs": [
+          "0xe514df98aa2bf107",
+          "0x72f804f188a9015",
+          "0xe5345f882a2bd107",
+          "0x70f005f988ab015"
+        ],
+        "delta": "0x100010000800000",
+        "nabla": "0x20801080002000",
+        "scalar_replay": true
+      },
+      "screen": {
+        "status": "SCREENED",
+        "samples": 1048576,
+        "seed": 3845204100747576390,
+        "nondegenerate_hits": 0,
+        "returning_hits": 0,
+        "probability": 0.0,
+        "marginal_99_percent_interval": [
+          0.0,
+          5.052856426924023e-06
+        ],
+        "random_permutation_single_trial_probability": "18446744073709551614/340282366920938463389587631136930004995",
+        "random_permutation_log2_probability": -64.0,
+        "assessment": "INCONCLUSIVE",
+        "scope": "Fresh uniformly sampled parameters and plaintexts; marginal interval, no multiple-testing or literature superiority claim"
+      },
+      "seconds": 648.5478727594018
+    }
+  ]
+}

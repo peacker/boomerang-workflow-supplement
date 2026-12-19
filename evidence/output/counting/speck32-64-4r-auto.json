@@ -1,0 +1,25 @@
+{
+  "event": "retained_boomerang_trail",
+  "method": "four_execution_projected_model_count",
+  "fixed_key": 0,
+  "fixed_input_bits": null,
+  "exclude_returning_quartets": false,
+  "epsilon": 0.3,
+  "delta": 0.05,
+  "seed": 20261127,
+  "timeout_in_seconds": 120,
+  "clauses": 16532,
+  "variables": 4004,
+  "status": "ESTIMATED",
+  "approximate_count": 207618048,
+  "input_space_size": 4294967296,
+  "probability": 0.04833984375,
+  "probability_interval_at_confidence": [
+    0.03718449519230769,
+    0.06284179687500001
+  ],
+  "confidence_at_least": 0.95,
+  "log2_probability": -4.370643379920391,
+  "weight": 4.370643379920391,
+  "elapsed_seconds": 3.344068292004522
+}

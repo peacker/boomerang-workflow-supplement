@@ -1,0 +1,33 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.simon_block_cipher:SimonBlockCipher",
+  "constructor_arguments": {
+    "block_bit_size": 48,
+    "key_bit_size": 72,
+    "number_of_rounds": 15
+  },
+  "rounds": 15,
+  "split": [
+    7,
+    1,
+    7
+  ],
+  "scope": "published SIMON48 15-round endpoint replay; uniform master key per trial",
+  "endpoints": {
+    "delta": "0x000040004111",
+    "nabla": "0x000640000100"
+  },
+  "published_source": "https://eprint.iacr.org/2024/2039 Table 2 and Section 7.2",
+  "paired_with": "measurement/inputs/simon48-72-15r-7-1-7-replay-candidate-cuda-uk-40.json",
+  "paired_with_sha256": "e2fa87b111b56cdc501c21dfcac527f3c05dde4274c0c46ca18874f1b23280b7",
+  "mode": "uniform_keys",
+  "shards": 4,
+  "trials_per_worker": 274877906944,
+  "threads": 1,
+  "seed_start": 202612020754,
+  "seed_stride": 1,
+  "server": "cuda3",
+  "backend": "cuda",
+  "batch_size": 1048576,
+  "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de",
+  "key_stream": "SplitMix64 per trial index; same seeds and indices as the paired candidate input"
+}

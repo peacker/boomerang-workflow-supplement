@@ -1,0 +1,33 @@
+{
+  "trials": 131072,
+  "sampling": "random_plaintexts",
+  "fixed_key": 0,
+  "seed": 20261127,
+  "fixed_input_bits": null,
+  "exclude_returning_quartets": false,
+  "differential": {
+    "successes": 88891,
+    "probability": 0.6781845092773438,
+    "status": "MEASURED",
+    "confidence_interval_95": [
+      0.6756501924771894,
+      0.680708381918647
+    ]
+  },
+  "trail": {
+    "successes": 6177,
+    "probability": 0.04712677001953125,
+    "status": "MEASURED",
+    "confidence_interval_95": [
+      0.045992768239504656,
+      0.048287316643285005
+    ]
+  },
+  "random_permutation_baseline_probability": 4.656612874703696e-10,
+  "differential_advantage_over_baseline": 0.6781845088116825,
+  "local_model_weight_bits": 2.0,
+  "local_model_probability_estimate": 0.25,
+  "input_pair_difference": 1056768,
+  "output_cross_pair_difference": 2147516418,
+  "elapsed_seconds": 3.270108088850975
+}

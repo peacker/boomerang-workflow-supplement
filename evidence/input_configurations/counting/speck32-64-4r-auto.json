@@ -1,0 +1,15 @@
+{
+  "search_output": "search/outputs/speck32-64-4r-auto.json",
+  "scope": "fixed master key",
+  "claasp_revision": "4e404a5928f22ffe47898aa1f10a40d64dc3d7de",
+  "counter": "ApproxMC",
+  "counter_package": "pyapproxmc 4.1.24",
+  "sat_solver": "CryptoMiniSat",
+  "settings": {
+    "fixed_key": 0,
+    "seed": 20261127,
+    "epsilon": 0.3,
+    "delta": 0.05,
+    "timeout_in_seconds": 120
+  }
+}

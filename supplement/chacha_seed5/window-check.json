@@ -1,0 +1,49 @@
+{
+  "manuscript_commit": "8c210b2",
+  "archived_seed5_endpoints_match": true,
+  "scope": "Independent uniform window inputs, ChaCha permutation core",
+  "published_window_counts_available": false,
+  "windows": {
+    "top": {
+      "quarter_stages": [
+        0,
+        2
+      ],
+      "hits": 2098156,
+      "trials": 4194304,
+      "seed": 20261130300,
+      "weight": 0.9993094829515714
+    },
+    "middle": {
+      "quarter_stages": [
+        2,
+        16
+      ],
+      "hits": 73818,
+      "trials": 4194304,
+      "seed": 20261130301,
+      "weight": 5.828314970230472
+    },
+    "bottom": {
+      "quarter_stages": [
+        16,
+        20
+      ],
+      "hits": 1045,
+      "trials": 4194304,
+      "seed": 20261130302,
+      "weight": 11.970712773031755
+    }
+  },
+  "control": {
+    "first_input": "b36e74f621a31931ee7ec4dbe181fc34171619527f045cbc6d39cd3eaf6783a400822ecc32459b5d16f6ec1c7e3970d048ca18534ee668bc4f0aa0f7e7f92ad2",
+    "first_encrypted": "cd6192c78bc532d92d6d8f0dc2568b62edff44e5796e734f30bd91017402517ef0d4dff35b9ed457b66d7e8813f272239f9e67c291ef80246ee2713b45a917e5",
+    "scope": "uniform",
+    "trials": 1048576,
+    "seed": 20261130000,
+    "full_hits": 0,
+    "distinct_hits": 0,
+    "distinct_same_prefix_hits": 0
+  },
+  "combined_weight": 31.768359482197123
+}

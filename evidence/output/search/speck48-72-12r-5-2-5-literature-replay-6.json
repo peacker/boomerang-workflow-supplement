@@ -1,0 +1,434 @@
+{
+  "cipher": "speck_p48_k72_o48_r12",
+  "model_type": "boomerang",
+  "solver_name": "gecode",
+  "solving_time_seconds": 2.058,
+  "memory_megabytes": -1,
+  "components_values": {
+    "upper_plaintext": {
+      "value": "0x020082120200",
+      "weight": 0
+    },
+    "upper_key": {
+      "value": "0x000000000000000000",
+      "weight": 0
+    },
+    "upper_xor_1_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_xor_2_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_xor_3_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_xor_4_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_xor_5_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_xor_6_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_intermediate_output_4_12": {
+      "value": "0x009120200010",
+      "weight": 0
+    },
+    "lower_key": {
+      "value": "0x000000000000000000",
+      "weight": 0
+    },
+    "lower_xor_5_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_6_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_7_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_8_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_9_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_10_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_11_5": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_rot_0_0": {
+      "value": "0x820200",
+      "weight": 0
+    },
+    "upper_modadd_0_1": {
+      "value": "0x707c00",
+      "weight": 10.0
+    },
+    "upper_xor_0_2": {
+      "value": "0x707c00",
+      "weight": 0
+    },
+    "upper_rot_0_3": {
+      "value": "0x901000",
+      "weight": 0
+    },
+    "upper_xor_0_4": {
+      "value": "0xe06c00",
+      "weight": 0
+    },
+    "upper_intermediate_output_0_6": {
+      "value": "0x707c00e06c00",
+      "weight": 0
+    },
+    "upper_rot_1_6": {
+      "value": "0x00707c",
+      "weight": 0
+    },
+    "upper_modadd_1_7": {
+      "value": "0xafdc44",
+      "weight": 16.0
+    },
+    "upper_xor_1_8": {
+      "value": "0xafdc44",
+      "weight": 0
+    },
+    "upper_rot_1_9": {
+      "value": "0x036007",
+      "weight": 0
+    },
+    "upper_xor_1_10": {
+      "value": "0xacbc43",
+      "weight": 0
+    },
+    "upper_intermediate_output_1_12": {
+      "value": "0xafdc44acbc43",
+      "weight": 0
+    },
+    "upper_rot_2_6": {
+      "value": "0x44afdc",
+      "weight": 0
+    },
+    "upper_modadd_2_7": {
+      "value": "0x67f01d",
+      "weight": 18.0
+    },
+    "upper_xor_2_8": {
+      "value": "0x67f01d",
+      "weight": 0
+    },
+    "upper_rot_2_9": {
+      "value": "0x65e21d",
+      "weight": 0
+    },
+    "upper_xor_2_10": {
+      "value": "0x021200",
+      "weight": 0
+    },
+    "upper_intermediate_output_2_12": {
+      "value": "0x67f01d021200",
+      "weight": 0
+    },
+    "upper_rot_3_6": {
+      "value": "0x1d67f0",
+      "weight": 0
+    },
+    "upper_modadd_3_7": {
+      "value": "0x009010",
+      "weight": 16.0
+    },
+    "upper_xor_3_8": {
+      "value": "0x009010",
+      "weight": 0
+    },
+    "upper_rot_3_9": {
+      "value": "0x109000",
+      "weight": 0
+    },
+    "upper_xor_3_10": {
+      "value": "0x100010",
+      "weight": 0
+    },
+    "upper_intermediate_output_3_12": {
+      "value": "0x009010100010",
+      "weight": 0
+    },
+    "upper_rot_4_6": {
+      "value": "0x100090",
+      "weight": 0
+    },
+    "upper_modadd_4_7": {
+      "value": "0x000080",
+      "weight": 3.0
+    },
+    "upper_xor_4_8": {
+      "value": "0x000080",
+      "weight": 0
+    },
+    "upper_rot_4_9": {
+      "value": "0x800080",
+      "weight": 0
+    },
+    "upper_xor_4_10": {
+      "value": "0x800000",
+      "weight": 0
+    },
+    "upper_intermediate_output_4_12": {
+      "value": "0x000080800000",
+      "weight": 0
+    },
+    "upper_rot_5_6": {
+      "value": "0x800000",
+      "weight": 0
+    },
+    "upper_modadd_5_7": {
+      "value": "0x000000",
+      "weight": 0.0
+    },
+    "upper_xor_5_8": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_rot_5_9": {
+      "value": "0x000004",
+      "weight": 0
+    },
+    "upper_xor_5_10": {
+      "value": "0x000004",
+      "weight": 0
+    },
+    "upper_intermediate_output_5_12": {
+      "value": "0x000000000004",
+      "weight": 0
+    },
+    "lower_rot_5_6": {
+      "value": "0x200091",
+      "weight": 0
+    },
+    "lower_modadd_5_7": {
+      "value": "0x000081",
+      "weight": 4.0
+    },
+    "lower_xor_5_8": {
+      "value": "0x000081",
+      "weight": 0
+    },
+    "lower_rot_5_9": {
+      "value": "0x000081",
+      "weight": 0
+    },
+    "lower_xor_5_10": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_intermediate_output_5_12": {
+      "value": "0x000081000000",
+      "weight": 0
+    },
+    "upper_rot_6_6": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "upper_modadd_6_7": {
+      "value": "0x000004",
+      "weight": 1.0
+    },
+    "upper_xor_6_8": {
+      "value": "0x000004",
+      "weight": 0
+    },
+    "upper_rot_6_9": {
+      "value": "0x000020",
+      "weight": 0
+    },
+    "upper_xor_6_10": {
+      "value": "0x000024",
+      "weight": 0
+    },
+    "upper_intermediate_output_6_12": {
+      "value": "0x000004000024",
+      "weight": 0
+    },
+    "lower_rot_6_6": {
+      "value": "0x810000",
+      "weight": 0
+    },
+    "lower_modadd_6_7": {
+      "value": "0x810000",
+      "weight": 1.0
+    },
+    "lower_xor_6_8": {
+      "value": "0x810000",
+      "weight": 0
+    },
+    "lower_rot_6_9": {
+      "value": "0x000000",
+      "weight": 0
+    },
+    "lower_xor_6_10": {
+      "value": "0x810000",
+      "weight": 0
+    },
+    "lower_intermediate_output_6_12": {
+      "value": "0x810000810000",
+      "weight": 0
+    },
+    "lower_rot_7_6": {
+      "value": "0x008100",
+      "weight": 0
+    },
+    "lower_modadd_7_7": {
+      "value": "0x7e7f00",
+      "weight": 15.0
+    },
+    "lower_xor_7_8": {
+      "value": "0x7e7f00",
+      "weight": 0
+    },
+    "lower_rot_7_9": {
+      "value": "0x080004",
+      "weight": 0
+    },
+    "lower_xor_7_10": {
+      "value": "0x767f04",
+      "weight": 0
+    },
+    "lower_intermediate_output_7_12": {
+      "value": "0x7e7f00767f04",
+      "weight": 0
+    },
+    "lower_rot_8_6": {
+      "value": "0x007e7f",
+      "weight": 0
+    },
+    "lower_modadd_8_7": {
+      "value": "0x53ff23",
+      "weight": 15.0
+    },
+    "lower_xor_8_8": {
+      "value": "0x53ff23",
+      "weight": 0
+    },
+    "lower_rot_8_9": {
+      "value": "0xb3f823",
+      "weight": 0
+    },
+    "lower_xor_8_10": {
+      "value": "0xe00700",
+      "weight": 0
+    },
+    "lower_intermediate_output_8_12": {
+      "value": "0x53ff23e00700",
+      "weight": 0
+    },
+    "lower_rot_9_6": {
+      "value": "0x2353ff",
+      "weight": 0
+    },
+    "lower_modadd_9_7": {
+      "value": "0x80b803",
+      "weight": 20.0
+    },
+    "lower_xor_9_8": {
+      "value": "0x80b803",
+      "weight": 0
+    },
+    "lower_rot_9_9": {
+      "value": "0x003807",
+      "weight": 0
+    },
+    "lower_xor_9_10": {
+      "value": "0x808004",
+      "weight": 0
+    },
+    "lower_intermediate_output_9_12": {
+      "value": "0x80b803808004",
+      "weight": 0
+    },
+    "lower_rot_10_6": {
+      "value": "0x0380b8",
+      "weight": 0
+    },
+    "lower_modadd_10_7": {
+      "value": "0x800084",
+      "weight": 8.0
+    },
+    "lower_xor_10_8": {
+      "value": "0x800084",
+      "weight": 0
+    },
+    "lower_rot_10_9": {
+      "value": "0x040024",
+      "weight": 0
+    },
+    "lower_xor_10_10": {
+      "value": "0x8400a0",
+      "weight": 0
+    },
+    "lower_intermediate_output_10_12": {
+      "value": "0x8000848400a0",
+      "weight": 0
+    },
+    "lower_rot_11_6": {
+      "value": "0x848000",
+      "weight": 0
+    },
+    "lower_modadd_11_7": {
+      "value": "0x0080a0",
+      "weight": 4.0
+    },
+    "lower_xor_11_8": {
+      "value": "0x0080a0",
+      "weight": 0
+    },
+    "lower_rot_11_9": {
+      "value": "0x200504",
+      "weight": 0
+    },
+    "lower_xor_11_10": {
+      "value": "0x2085a4",
+      "weight": 0
+    },
+    "lower_cipher_output_11_12": {
+      "value": "0x0080a02085a4",
+      "weight": 0
+    }
+  },
+  "total_weight": "251.01",
+  "status": "SATISFIABLE",
+  "solver_status": "SATISFIED",
+  "upper_weight": 63.0,
+  "middle_weight": 1.01,
+  "lower_weight": 62.0,
+  "boomerang_structure": {
+    "top_part_number_of_rounds": 5,
+    "middle_part_number_of_rounds": 2,
+    "bottom_part_number_of_rounds": 5
+  },
+  "boomerang_probability_factors": {
+    "p": 1.0842021724855044e-19,
+    "q": 2.168404344971009e-19,
+    "r": 0.49654624771851796,
+    "p_squared_q_squared_r": 2.74448453804597e-76,
+    "log2_p_squared_q_squared_r": -251.01,
+    "kind": "local_characteristic_estimate"
+  },
+  "weight_type": "local_characteristic_weight_estimate",
+  "building_time_seconds": 0.002080521546304226
+}

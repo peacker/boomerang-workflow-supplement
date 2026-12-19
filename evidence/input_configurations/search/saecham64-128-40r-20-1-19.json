@@ -1,0 +1,18 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.saecham_block_cipher:SaechamBlockCipher",
+  "constructor_arguments": {
+    "number_of_rounds": 40
+  },
+  "split": [
+    20,
+    1,
+    19
+  ],
+  "middle_model": "exact",
+  "exclude_returning_quartets": true,
+  "solver": "cp-sat",
+  "time_limit_seconds": 7200,
+  "threads": 64,
+  "server": "epyc3",
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2"
+}

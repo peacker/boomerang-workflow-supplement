@@ -1,0 +1,11 @@
+{
+  "search_output": "search/outputs/cham64-128-18r-8-2-8-gecode.json",
+  "scope": "fixed master key",
+  "trials": 131072,
+  "seed": 2026121406,
+  "method": "validate_boomerang_trail_for_fixed_key",
+  "fixed_key": 0,
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "server": "tacocat",
+  "threads": 1
+}

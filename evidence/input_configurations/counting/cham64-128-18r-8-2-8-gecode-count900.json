@@ -1,0 +1,17 @@
+{
+  "search_output": "search/outputs/cham64-128-18r-8-2-8-gecode.json",
+  "scope": "fixed master key",
+  "counter": "ApproxMC",
+  "counter_package": "pyapproxmc 4.1.24",
+  "sat_solver": "CryptoMiniSat",
+  "settings": {
+    "fixed_key": 0,
+    "seed": 2026121406,
+    "epsilon": 0.3,
+    "delta": 0.05,
+    "timeout_in_seconds": 900
+  },
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "server": "tacocat",
+  "threads": 1
+}

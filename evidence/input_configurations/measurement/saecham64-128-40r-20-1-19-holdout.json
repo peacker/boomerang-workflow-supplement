@@ -1,0 +1,16 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.saecham_block_cipher:SaechamBlockCipher",
+  "constructor_arguments": {
+    "number_of_rounds": 40
+  },
+  "search_reference": "search/references/saecham64-128-40r-20-1-19.json",
+  "search_reference_sha256": "3c7914ceeadc61c0f14117c6c2599b1540e4851802732b20366407bc86e8fa4f",
+  "trials_per_worker": 17179869184,
+  "threads": 64,
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "mode": "uniform_keys",
+  "shards": 64,
+  "seed_start": 2026114001,
+  "seed_stride": 2,
+  "server": "epyc1"
+}

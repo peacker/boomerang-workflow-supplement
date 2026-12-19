@@ -1,0 +1,2 @@
+# Preserve archived solver output exactly; its original whitespace is data.
+*.log whitespace=-blank-at-eol

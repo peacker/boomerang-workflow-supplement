@@ -1,0 +1,16 @@
+{
+  "event": "retained_boomerang_trail",
+  "method": "four_execution_projected_model_count",
+  "fixed_key": 0,
+  "fixed_input_bits": null,
+  "exclude_returning_quartets": false,
+  "epsilon": 0.3,
+  "delta": 0.05,
+  "seed": 2026120201,
+  "timeout_in_seconds": 600,
+  "clauses": 124768,
+  "variables": 31840,
+  "status": "TIMEOUT",
+  "probability": null,
+  "elapsed_seconds": 600.5570903783664
+}

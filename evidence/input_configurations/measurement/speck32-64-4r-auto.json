@@ -1,0 +1,11 @@
+{
+  "search_output": "search/outputs/speck32-64-4r-auto.json",
+  "scope": "fixed master key",
+  "trials": 131072,
+  "seed": 20261127,
+  "method": "validate_boomerang_trail_for_fixed_key",
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "fixed_key": 0,
+  "server": "epyc1",
+  "threads": 1
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "quadratic_character_sum_checks": 3222,
+  "fixed_key_exhaustive": [
+    {
+      "all_boundary_tuples": 4096,
+      "fixed_middle_keys": 4,
+      "exact_fixed_key_cases": 16384,
+      "all_fixed_key_counts_match": true,
+      "key_dependent_boundaries": 120
+    },
+    {
+      "all_boundary_tuples": 4096,
+      "fixed_middle_keys": 4,
+      "exact_fixed_key_cases": 16384,
+      "all_fixed_key_counts_match": true,
+      "key_dependent_boundaries": 120
+    },
+    {
+      "all_boundary_tuples": 4096,
+      "fixed_middle_keys": 4,
+      "exact_fixed_key_cases": 16384,
+      "all_fixed_key_counts_match": true,
+      "key_dependent_boundaries": 80
+    }
+  ],
+  "two_bit_example_probabilities": [
+    "3/8",
+    "3/8",
+    "1/8",
+    "1/8"
+  ],
+  "all_checks_pass": true,
+  "nondegenerate_five_bit_word_example": [
+    {
+      "middle_key": 0,
+      "all_inputs": 1024,
+      "successes": 384,
+      "nondegenerate_successes": 384,
+      "probability": "3/8",
+      "overlap_rank": 1,
+      "fiber_counts": [
+        24,
+        8
+      ]
+    },
+    {
+      "middle_key": 4,
+      "all_inputs": 1024,
+      "successes": 128,
+      "nondegenerate_successes": 128,
+      "probability": "1/8",
+      "overlap_rank": 1,
+      "fiber_counts": [
+        24,
+        8
+      ]
+    }
+  ],
+  "scope": "Exact isolated retained-event probabilities, fixed middle keyword, arbitrary outer keywords. Not a full-cipher probability estimator."
+}

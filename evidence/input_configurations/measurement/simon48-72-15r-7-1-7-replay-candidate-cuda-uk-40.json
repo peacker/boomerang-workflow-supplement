@@ -1,0 +1,14 @@
+{
+  "search_output": "search/outputs/simon48-72-15r-7-1-7-replay-candidate.json",
+  "search_output_sha256": "dd136beea404e03c2e9b77e9dc67e68f703051d019d9ba6dd43b9571697953d7",
+  "mode": "uniform_keys",
+  "shards": 4,
+  "trials_per_worker": 274877906944,
+  "threads": 1,
+  "seed_start": 202612020754,
+  "seed_stride": 1,
+  "server": "cuda3",
+  "backend": "cuda",
+  "batch_size": 1048576,
+  "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de"
+}

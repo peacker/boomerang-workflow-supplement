@@ -1,0 +1,19 @@
+{
+  "registered_date": "2026-11-21",
+  "status": "prespecified_before_running",
+  "cipher": "SIMON32/64",
+  "rounds": 13,
+  "keys": 256,
+  "key_generator": "NumPy PCG64",
+  "key_seed": 20261130,
+  "candidate": {"delta": "0x00014004", "nabla": "0x40040001"},
+  "reference": {"delta": "0x00100044", "nabla": "0x11000400"},
+  "reference_source": "Yu and Teh, JISA89(2025)103950; single-key XOR boomerang external event",
+  "per_key_unordered_input_pairs": 2147483648,
+  "shared_keys_for_candidate_and_reference": true,
+  "primary_comparison": "Uniform-key mean external probability ratio and probability difference",
+  "uncertainty": "Paired key-percentile bootstrap, 100000 replicates, nominal97.5% interval, seed20261201; approximate inference over keys, exact input counts",
+  "secondary_outputs": ["Per-key counts", "Winning/losing/tied keys", "Nondegenerate counts", "Probability distribution over keys"],
+  "stopping_rule": "Complete all256 keys, no data-dependent early stopping, no changes to difference pairs",
+  "scope": "Independent holdout replication against a specified baseline, not an exhaustive literature-record assertion or an all-key guarantee"
+}

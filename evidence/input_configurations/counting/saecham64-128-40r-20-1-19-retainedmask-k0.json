@@ -1,0 +1,19 @@
+{
+  "search_output": "search/outputs/saecham64-128-40r-20-1-19.json",
+  "scope": "fixed master key",
+  "counter": "ApproxMC",
+  "counter_package": "pyapproxmc 4.1.24",
+  "sat_solver": "CryptoMiniSat",
+  "settings": {
+    "fixed_key": 0,
+    "seed": 2026120201,
+    "epsilon": 0.3,
+    "delta": 0.05,
+    "timeout_in_seconds": 600,
+    "exclude_returning_quartets": false
+  },
+  "claasp_revision": "79dc049551cc7cd0b3968c1acdf8d6fbc338560e",
+  "server": "epyc1",
+  "threads": 1,
+  "note": "Audit of retained_bit_positions handling at the all-zero key."
+}

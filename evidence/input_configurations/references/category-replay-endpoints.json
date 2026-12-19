@@ -1,0 +1,29 @@
+{
+  "simon32-64-13r-6-1-6-replay-candidate": {
+    "category": 2,
+    "role": "candidate",
+    "delta": "0x00014004",
+    "nabla": "0x40040001",
+    "source": "internal/research/holdout_simon32/plan.json",
+    "source_sha256": "c8923d4f7bc191ddd0cbe2c7903d3964849594f61b9eeb47b720755e205ba0a6",
+    "original_trials": 549755813888
+  },
+  "simon48-72-15r-7-1-7-replay-candidate": {
+    "category": 2,
+    "role": "candidate",
+    "delta": "0x000008000022",
+    "nabla": "0x200002800000",
+    "source": "internal/research/simon48_reference/gpu/full_candidate_plans/candidate15_72_full.json",
+    "source_sha256": "f1c69ee755ac8ca3fbe7d283024789a43a9ef0c355eefd59869dc2e903ad327b",
+    "original_trials": 4398046511104
+  },
+  "simon48-96-15r-7-1-7-replay-candidate": {
+    "category": 2,
+    "role": "candidate",
+    "delta": "0x000008000022",
+    "nabla": "0x200002800000",
+    "source": "internal/research/simon48_reference/gpu/full_candidate_plans/candidate15_96_full.json",
+    "source_sha256": "caef2377f1b5c2988ddc8cccd9aadf318c6727c8563683299e361b394c3ac2b9",
+    "original_trials": 4398046511104
+  }
+}

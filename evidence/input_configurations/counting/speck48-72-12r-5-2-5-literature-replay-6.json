@@ -1,0 +1,17 @@
+{
+  "search_output": "search/outputs/speck48-72-12r-5-2-5-literature-replay-6.json",
+  "scope": "fixed master key",
+  "counter": "ApproxMC",
+  "counter_package": "pyapproxmc 4.1.24",
+  "sat_solver": "CryptoMiniSat",
+  "settings": {
+    "fixed_key": 0,
+    "seed": 202612017000,
+    "epsilon": 0.3,
+    "delta": 0.05,
+    "timeout_in_seconds": 600
+  },
+  "claasp_revision": "50b28fd5bfc807b8c7a56c7fcd1e20b8fe538da7",
+  "server": "cuda4",
+  "threads": 1
+}

@@ -1,0 +1,14 @@
+{
+  "search_output": "search/outputs/speck48-72-12r-5-2-5-literature-replay-6.json",
+  "search_output_sha256": "a21aca6134cfddb04c52fc0ac8a1ece0a080eb9b048aeed3fe9df7c868b393b9",
+  "mode": "uniform_keys",
+  "shards": 16,
+  "trials_per_worker": 1099511627776,
+  "threads": 1,
+  "seed_start": 202612021000,
+  "seed_stride": 1,
+  "server": "tacocat",
+  "backend": "cuda",
+  "batch_size": 1048576,
+  "claasp_revision": "096b9193f23b826982ed4ca51c68491b1bb631de"
+}

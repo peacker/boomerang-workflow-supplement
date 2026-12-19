@@ -1,0 +1,23 @@
+{
+  "scope": "uniform 512-bit inputs, five-round invertible ChaCha permutation core",
+  "endpoint_source": "main.tex at 8c210b2, seed 5 re-decomposition",
+  "shards": 64,
+  "trials": 68719476736,
+  "full_hits": 34,
+  "distinct_hits": 34,
+  "distinct_same_prefix_hits": 0,
+  "probability": 4.94765117764473e-10,
+  "weight": 30.91253715874966,
+  "confidence_level": 0.95,
+  "clopper_pearson_probability_interval": [
+    3.4263922696397506e-10,
+    6.913846604661698e-10
+  ],
+  "clopper_pearson_weight_interval": [
+    30.429792353538982,
+    31.442590621424916
+  ],
+  "paper_window_product_weight": 31.8118,
+  "paper_window_product_expected_hits": 18.229461000293018,
+  "binomial_one_sided_upper_tail_at_paper_estimate": 0.0006117827311311648
+}

@@ -1,0 +1,16 @@
+{
+  "cipher": "claasp.ciphers.block_ciphers.speck_block_cipher:SpeckBlockCipher",
+  "constructor_arguments": {
+    "block_bit_size": 32,
+    "key_bit_size": 64,
+    "number_of_rounds": 4
+  },
+  "rounds": 4,
+  "scope": "single-key difference model",
+  "search_method": "find_lowest_weight_boomerang_trail",
+  "search_seed": null,
+  "solver": "gecode",
+  "time_limit_seconds": 30,
+  "claasp_revision": "bed4e1ffe21908f539456a528da04b792aa9ccc2",
+  "optimize_round_split": true
+}
